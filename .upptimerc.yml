@@ -7,9 +7,6 @@ sites:
     expectedStatusCodes:
       - 200
     maxResponseTime: 5000
-  - name: DetailBook website
-    url: https://detailbook.co.uk
-    maxResponseTime: 5000
 
 status-website:
   cname: status.detailbook.co.uk
